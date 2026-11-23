@@ -1,39 +1,39 @@
 {
-  "total_seconds": 45288.661624,
-  "human_readable_total": "12 hrs 34 mins",
-  "daily_average": 6470,
-  "human_readable_daily_average": "1 hr 47 mins",
+  "total_seconds": 30367.722,
+  "human_readable_total": "8 hrs 26 mins",
+  "daily_average": 15184,
+  "human_readable_daily_average": "4 hrs 13 mins",
   "all_time_total": "0 hrs",
   "languages": [
     {
       "name": "Java",
-      "percent": 59,
-      "total_seconds": 37731.802624
-    },
-    {
-      "name": "Other",
-      "percent": 29,
-      "total_seconds": 18665.461848
-    },
-    {
-      "name": "TypeScript",
-      "percent": 4,
-      "total_seconds": 2629.888
+      "percent": 99,
+      "total_seconds": 30014.737
     },
     {
       "name": "JSON",
-      "percent": 3,
-      "total_seconds": 1641.168
-    },
-    {
-      "name": "Groovy",
-      "percent": 2,
-      "total_seconds": 1478.035
-    },
-    {
-      "name": "AsciiDoc",
       "percent": 1,
-      "total_seconds": 778.736
+      "total_seconds": 350.239
+    },
+    {
+      "name": "HTML",
+      "percent": 0,
+      "total_seconds": 1.24
+    },
+    {
+      "name": "SQL",
+      "percent": 0,
+      "total_seconds": 1.223
+    },
+    {
+      "name": "Markdown",
+      "percent": 0,
+      "total_seconds": 0.178
+    },
+    {
+      "name": "Gradle",
+      "percent": 0,
+      "total_seconds": 0.105
     }
   ],
   "editors": [

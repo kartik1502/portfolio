@@ -1,79 +1,46 @@
 {
-  "updatedAt": "2026-11-16T15:04:53.872Z",
-  "start": "2026-11-09",
-  "end": "2026-11-14",
+  "updatedAt": "2026-11-23T17:36:07.662Z",
+  "start": "2026-11-20",
+  "end": "2026-11-22",
   "range": "last_7_days",
   "repos": [
     {
       "name": "fineract",
-      "seconds": 32803,
+      "seconds": 33298,
       "percent": 100,
       "color": ""
     }
   ],
   "daily": [
     {
-      "date": "2026-11-09",
-      "total": 12098,
+      "date": "2026-11-20",
+      "total": 10638,
       "projects": [
         {
           "name": "fineract",
-          "seconds": 12098,
+          "seconds": 10638,
           "color": ""
         }
       ]
     },
     {
-      "date": "2026-11-10",
-      "total": 5227,
+      "date": "2026-11-21",
+      "total": 19730,
       "projects": [
         {
           "name": "fineract",
-          "seconds": 5227,
+          "seconds": 19730,
           "color": ""
         }
       ]
     },
     {
-      "date": "2026-11-11",
-      "total": 4251,
+      "date": "2026-11-22",
+      "total": 2930,
       "projects": [
         {
           "name": "fineract",
-          "seconds": 4251,
-          "color": ""
-        }
-      ]
-    },
-    {
-      "date": "2026-11-12",
-      "total": 1321,
-      "projects": [
-        {
-          "name": "fineract",
-          "seconds": 1321,
-          "color": ""
-        }
-      ]
-    },
-    {
-      "date": "2026-11-13",
-      "total": 5722,
-      "projects": [
-        {
-          "name": "fineract",
-          "seconds": 5722,
-          "color": ""
-        }
-      ]
-    },
-    {
-      "date": "2026-11-14",
-      "total": 4184,
-      "projects": [
-        {
-          "name": "fineract",
-          "seconds": 4184,
+          "seconds": 2930,
           "color": ""
         }
       ]
