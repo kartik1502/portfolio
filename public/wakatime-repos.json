@@ -1,46 +1,24 @@
 {
-  "updatedAt": "2026-11-23T17:36:07.662Z",
-  "start": "2026-11-20",
-  "end": "2026-11-22",
+  "updatedAt": "2026-11-30T05:57:37.947Z",
+  "start": "2026-11-29",
+  "end": "2026-11-29",
   "range": "last_7_days",
   "repos": [
     {
       "name": "fineract",
-      "seconds": 33298,
+      "seconds": 5807,
       "percent": 100,
       "color": ""
     }
   ],
   "daily": [
     {
-      "date": "2026-11-20",
-      "total": 10638,
+      "date": "2026-11-29",
+      "total": 5807,
       "projects": [
         {
           "name": "fineract",
-          "seconds": 10638,
-          "color": ""
-        }
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "total": 19730,
-      "projects": [
-        {
-          "name": "fineract",
-          "seconds": 19730,
-          "color": ""
-        }
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "total": 2930,
-      "projects": [
-        {
-          "name": "fineract",
-          "seconds": 2930,
+          "seconds": 5807,
           "color": ""
         }
       ]

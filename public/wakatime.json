@@ -1,39 +1,19 @@
 {
-  "total_seconds": 30367.722,
-  "human_readable_total": "8 hrs 26 mins",
-  "daily_average": 15184,
-  "human_readable_daily_average": "4 hrs 13 mins",
+  "total_seconds": 4074.625,
+  "human_readable_total": "1 hr 7 mins",
+  "daily_average": 4075,
+  "human_readable_daily_average": "1 hr 7 mins",
   "all_time_total": "0 hrs",
   "languages": [
     {
       "name": "Java",
-      "percent": 99,
-      "total_seconds": 30014.737
+      "percent": 100,
+      "total_seconds": 4074.357
     },
     {
-      "name": "JSON",
-      "percent": 1,
-      "total_seconds": 350.239
-    },
-    {
-      "name": "HTML",
+      "name": "AsciiDoc",
       "percent": 0,
-      "total_seconds": 1.24
-    },
-    {
-      "name": "SQL",
-      "percent": 0,
-      "total_seconds": 1.223
-    },
-    {
-      "name": "Markdown",
-      "percent": 0,
-      "total_seconds": 0.178
-    },
-    {
-      "name": "Gradle",
-      "percent": 0,
-      "total_seconds": 0.105
+      "total_seconds": 0.268
     }
   ],
   "editors": [

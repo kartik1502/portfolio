@@ -1,8 +1,15 @@
 {
-  "updatedAt": "2026-11-23T17:36:08.292Z",
-  "totalMerged": 6,
-  "projects": 2,
+  "updatedAt": "2026-11-30T05:57:38.536Z",
+  "totalMerged": 7,
+  "projects": 3,
   "latest": [
+    {
+      "repo": "apache/fineract",
+      "number": 6855,
+      "title": "FINERACT-3181: Return typed objects from client API resources",
+      "url": "https://github.com/apache/fineract/pull/6855",
+      "mergedAt": "2026-11-28T17:44:19Z"
+    },
     {
       "repo": "reticlehq/reticle",
       "number": 2090,
@@ -30,13 +37,6 @@
       "title": "fix: clear completed-issue inbox notifications including unread",
       "url": "https://github.com/croffasia/itsaplan/pull/660",
       "mergedAt": "2026-10-21T20:17:17Z"
-    },
-    {
-      "repo": "croffasia/itsaplan",
-      "number": 656,
-      "title": "feat(web): add inline checkboxes to issue descriptions",
-      "url": "https://github.com/croffasia/itsaplan/pull/656",
-      "mergedAt": "2026-10-21T14:55:33Z"
     }
   ]
 }
